@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Titanium module build output (both platforms)
+build/
+dist/
+tmp/
+*.zip
+metadata.json
+
+# Android build artifacts
+android/libs/
+.gradle/
+local.properties
+build.properties
+.classpath
+.project
+.settings/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/
+DerivedData/

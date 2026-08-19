@@ -1,0 +1,19 @@
+#
+# this is your module manifest and used by Titanium
+# during compilation, packaging, distribution, etc.
+#
+version: 1.0.0
+apiversion: 2
+architectures: arm64 x86_64
+mac: false
+description: Displays 360-degree equirectangular panorama images with touch and gyro rotation
+author: miga
+license: MIT
+copyright: Copyright (c) 2026 by miga
+
+# these should not be edited
+name: TiPanorama
+moduleid: ti.panorama
+guid: dc0eeea7-7859-4713-9a60-e19c59d446ae
+platform: iphone
+minsdk: 13.4.0.GA
